@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaPure | Services</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4fbff;
+            color: #17384d;
+        }
+
+        nav {
+            background: #087eb5;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #b8ecff;
+        }
+
+        .heading {
+            background: #d9f3ff;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .heading h1 {
+            color: #087eb5;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .services {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .service-card {
+            background: white;
+            width: 280px;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #0001;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .service-card .icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: #087eb5;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            line-height: 1.7;
+        }
+
+        .delivery {
+            background: #d9f3ff;
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .delivery h2 {
+            color: #087eb5;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #075477;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 7px;
+                display: inline-block;
+            }
+
+            .heading h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>AquaPure</h2>
+
+    <div>
+        <a href="index.html">Index</a>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section class="heading">
+    <h1>Our Services</h1>
+    <p>Discover the services provided by AquaPure.</p>
+</section>
+
+<section class="services">
+
+    <h2>What We Offer</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="icon">💧</div>
+            <h3>Pure Drinking Water</h3>
+            <p>
+                We focus on providing quality drinking water
+                for everyday hydration.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🚚</div>
+            <h3>Home Delivery</h3>
+            <p>
+                Convenient water delivery service for homes
+                and offices.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🏢</div>
+            <h3>Office Supply</h3>
+            <p>
+                Water supply solutions for offices,
+                businesses and workplaces.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🛒</div>
+            <h3>Product Variety</h3>
+            <p>
+                Different bottle sizes to meet your
+                daily drinking water needs.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🤝</div>
+            <h3>Customer Support</h3>
+            <p>
+                We aim to provide helpful customer support
+                and a better experience.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">📦</div>
+            <h3>Bulk Orders</h3>
+            <p>
+                Convenient bulk ordering options for
+                events and business requirements.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="delivery">
+    <h2>Stay Fresh With AquaPure</h2>
+    <p>Pure water for your everyday life.</p>
+</section>
+
+<footer>
+    <p>© 2026 AquaPure Water Company. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

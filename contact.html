@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaPure | Contact Us</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4fbff;
+            color: #17384d;
+        }
+
+        nav {
+            background: #087eb5;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #b8ecff;
+        }
+
+        .heading {
+            background: #d9f3ff;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .heading h1 {
+            color: #087eb5;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .contact-section {
+            padding: 60px 8%;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info {
+            width: 350px;
+            padding: 30px;
+            background: #087eb5;
+            color: white;
+            border-radius: 15px;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 25px;
+        }
+
+        .contact-info p {
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        .contact-form {
+            background: white;
+            width: 450px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #0001;
+        }
+
+        .contact-form h2 {
+            color: #087eb5;
+            margin-bottom: 25px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            outline: none;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #087eb5;
+        }
+
+        .contact-form textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            background: #087eb5;
+            color: white;
+            padding: 13px 30px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .contact-form button:hover {
+            background: #04577e;
+        }
+
+        footer {
+            background: #075477;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 7px;
+                display: inline-block;
+            }
+
+            .contact-form,
+            .contact-info {
+                width: 100%;
+            }
+
+            .heading h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>AquaPure</h2>
+
+    <div>
+        <a href="index.html">Index</a>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section class="heading">
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you.</p>
+</section>
+
+<section class="contact-section">
+
+    <div class="contact-info">
+
+        <h2>Get In Touch</h2>
+
+        <p>📍 Address: Karachi, Pakistan</p>
+
+        <p>📧 Email: info@aquapure.com</p>
+
+        <p>📞 Phone: +92 300 1234567</p>
+
+        <p>
+            Have questions about our products or services?
+            Contact us and let us know how we can help.
+        </p>
+
+    </div>
+
+    <div class="contact-form">
+
+        <h2>Send Us a Message</h2>
+
+        <form onsubmit="sendMessage(event)">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter Your Name"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Your Email"
+                   required>
+
+            <input type="text"
+                   id="subject"
+                   placeholder="Enter Subject"
+                   required>
+
+            <textarea id="message"
+                      placeholder="Write Your Message"
+                      required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 AquaPure Water Company. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function sendMessage(event) {
+        event.preventDefault();
+
+        let name = document.getElementById("name").value;
+
+        alert("Thank you " + name + "! Your message has been received.");
+
+        document.querySelector("form").reset();
+    }
+</script>
+
+</body>
+</html>
