@@ -1,14 +1,203 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>AquaPure | Welcome</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4fbff;
+            color: #123047;
+        }
+
+        nav {
+            background: #087eb5;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #b8ecff;
+        }
+
+        .hero {
+            min-height: 520px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 50px 8%;
+            background: linear-gradient(120deg, #d9f3ff, #ffffff);
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            color: #087eb5;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #087eb5;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #04577e;
+        }
+
+        .hero img {
+            width: 280px;
+            max-width: 40%;
+        }
+
+        .features {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 260px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #0001;
+        }
+
+        .card h3 {
+            color: #087eb5;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #075477;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        @media(max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero img {
+                max-width: 80%;
+                margin-top: 30px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>hello world</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim fugiat nulla repellat ea id commodi ab, iure quasi asperiores blanditiis, non veniam voluptatibus doloremque nam maiores earum eligendi molestias dolor.</p>
-    <img src="https://images.pexels.com/photos/31064522/pexels-photo-31064522.jpeg"width"200" height="30" alt="">
-    <button>click</button>
+
+<nav>
+    <div class="logo">AquaPure</div>
+    <div>
+        <a href="index.html">Index</a>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Pure Water, Healthy Life</h1>
+        <p>
+            Welcome to AquaPure. We believe that clean and fresh
+            drinking water is the foundation of a healthy lifestyle.
+        </p>
+        <a href="home.html" class="btn">Explore More</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600"
+         alt="Water bottle">
+</section>
+
+<section class="features">
+    <h2>Why Choose AquaPure?</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Pure Quality</h3>
+            <p>Quality-focused drinking water for everyday life.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fresh Water</h3>
+            <p>Enjoy refreshing water whenever you need it.</p>
+        </div>
+
+        <div class="card">
+            <h3>Easy to Carry</h3>
+            <p>Convenient bottles for home, school and travel.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 AquaPure Water Company. All Rights Reserved.</p>
+</footer>
+
 </body>
 </html>
